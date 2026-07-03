@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "36dd506013c6a4af",
+    "type": "split",
+    "children": [
+      {
+        "id": "ce8a8688b9e4b63f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "563ee609f6a44573",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sistema Tickets/03 - Decisiones Técnicas/ADR-001 Uso de PDO.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ADR-001 Uso de PDO"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3def4d4037e4e02e",
+    "type": "split",
+    "children": [
+      {
+        "id": "d9b178a60fc24cdd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "96c5faa6b776babc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "5fadad2b78f2c1bd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "189f48e667bb97af",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b2c534ae550e709e",
+    "type": "split",
+    "children": [
+      {
+        "id": "8c5e84d36c0fc4f9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f0c195d8b3fb3c4c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Sistema Tickets/03 - Decisiones Técnicas/ADR-001 Uso de PDO.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de ADR-001 Uso de PDO"
+            }
+          },
+          {
+            "id": "d8d81dabeb2b18d2",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Sistema Tickets/03 - Decisiones Técnicas/ADR-001 Uso de PDO.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de ADR-001 Uso de PDO"
+            }
+          },
+          {
+            "id": "00eec5ff57cc1720",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "2d661a407b9a25bb",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "d2622011fec76275",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Sistema Tickets/03 - Decisiones Técnicas/ADR-001 Uso de PDO.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de ADR-001 Uso de PDO"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "563ee609f6a44573",
+  "lastOpenFiles": [
+    "Sistema Tickets/01 - Documentación/Base de Datos/Sin título.canvas",
+    "Sistema Tickets/01 - Documentación/Base de Datos/Tablas/clientes.md",
+    "Sistema Tickets/01 - Documentación/Base de Datos/Tablas/tickets.md",
+    "Sistema Tickets/01 - Documentación/Base de Datos/Tablas/users.md",
+    "Sistema Tickets/01 - Documentación/Clases/Client.md",
+    "Sistema Tickets/03 - Decisiones Técnicas/ADR-001 Uso de PDO.md",
+    "Sistema Tickets/03 - Decisiones Técnicas/ADR-002 Organizacion del proyecto.md",
+    "Sistema Tickets/Home.md",
+    "Sistema Tickets/02 - Agente IA/Reglas.md",
+    "01 - Documentacion/Clases/Database.md",
+    "Sistema Tickets/01 - Documentación/Base de Datos/Tablas/historial_tickets.md",
+    "Sistema Tickets/01 - Documentación/Base de Datos/Tablas",
+    "Sistema Tickets/02 - Agente IA/Prompt Base.md",
+    "Sistema Tickets/02 - Agente IA/Convenciones.md",
+    "Sistema Tickets/02 - Agente IA/Contexto del Proyecto.md",
+    "Sistema Tickets/04 - Tareas/Pendientes.md",
+    "Sistema Tickets/04 - Tareas/Mejoras Futuras.md",
+    "Sistema Tickets/00 - General/Arquitectura.md",
+    "Sistema Tickets/01 - Documentación/Clases/History.md",
+    "Sistema Tickets/01 - Documentación/Base de Datos/Tablas.md",
+    "Sistema Tickets/01 - Documentación/Clases/Auth.md",
+    "Sistema Tickets/01 - Documentación/Clases/User.md",
+    "Sistema Tickets/01 - Documentación/Base de Datos/Relaciones.md",
+    "Sistema Tickets/01 - Documentación/Clases/Database.md",
+    "Sistema Tickets/01 - Documentación/Clases/Ticket.md",
+    "01 - Documentacion/Clases",
+    "01 - Documentacion",
+    "Sistema Tickets/01 - Documentación/Base de Datos/Modelo.md",
+    "Sistema Tickets/00 - General/Objetivos.md"
+  ]
+}
